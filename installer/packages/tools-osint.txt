@@ -1,0 +1,3 @@
+# Arkry · OSINT
+sherlock
+# maigret -> pipx (notes/outside-pacman.md)

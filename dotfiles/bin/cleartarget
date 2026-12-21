@@ -1,0 +1,3 @@
+#!/bin/sh
+# cleartarget --> clears the target IP.
+rm -f "$HOME/.cache/arkry/target"

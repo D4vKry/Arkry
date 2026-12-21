@@ -1,0 +1,31 @@
+# Arkry · base system packages (non-pentest)
+# EFI boot + systemd-boot (no grub)
+base
+base-devel
+linux
+linux-firmware
+efibootmgr
+networkmanager
+openssh
+sudo
+git
+curl
+wget
+rsync
+zip
+unzip
+tree
+jq
+lsd
+rlwrap
+pacman-contrib
+reflector
+# shell
+zsh
+zsh-autosuggestions
+zsh-syntax-highlighting
+# editor / terminal base
+neovim
+tmux
+# VPN (HTB/THM)
+openvpn

@@ -1,0 +1,13 @@
+# Arkry · Active Directory / Windows
+# NetExec replaces CrackMapExec (unified into netexec)
+netexec
+impacket
+bloodhound
+bloodhound-python
+bloodyad
+evil-winrm
+smbmap
+responder
+pcredz
+mimikatz
+freetds

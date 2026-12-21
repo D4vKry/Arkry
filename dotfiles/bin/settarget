@@ -1,0 +1,10 @@
+#!/bin/sh
+# settarget <ip>  --> sets the target IP shown in polybar.
+# with no argument, it asks via rofi.
+d="$HOME/.cache/arkry"; mkdir -p "$d"
+if [ -n "${1:-}" ]; then
+  printf '%s' "$1" > "$d/target"
+else
+  ip=$(printf '' | rofi -dmenu -p "Target IP") || exit 0
+  [ -n "$ip" ] && printf '%s' "$ip" > "$d/target"
+fi

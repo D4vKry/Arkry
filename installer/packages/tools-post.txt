@@ -1,0 +1,5 @@
+# Arkry · exploitation / post / pivoting / phishing
+metasploit
+chisel
+gophish
+# penelope, peass (linpeas/winpeas) -> notes/outside-pacman.md

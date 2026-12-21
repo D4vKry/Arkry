@@ -1,0 +1,15 @@
+# editor / OS junk
+.DS_Store
+*.swp
+*~
+
+# installer backups (created at runtime, not source)
+*.arkry.bak
+*.pre-arkry
+
+# resolver output
+installer/resolver.txt
+
+# python
+__pycache__/
+*.pyc

@@ -1,0 +1,10 @@
+# Arkry · web
+gobuster
+ffuf
+dirsearch
+nuclei
+whatweb
+caido-desktop
+sqlmap
+wpscan
+git-dumper

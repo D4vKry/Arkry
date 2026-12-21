@@ -1,0 +1,34 @@
+# Arkry · desktop (bspwm + minimal X11)
+# Minimal Xorg: do NOT install the whole 'xorg' group
+xorg-server
+xorg-xinit
+xorg-xrandr
+xorg-xsetroot
+xorg-xset
+xorg-xprop
+xorg-xauth
+xorg-xrdb
+# WM and stack
+bspwm
+sxhkd
+polybar
+picom
+rofi
+kitty
+feh
+dunst
+xclip
+xdotool
+maim
+lxappearance
+# browser
+firefox
+# themes / icons / fonts
+papirus-icon-theme
+materia-gtk-theme
+ttf-jetbrains-mono-nerd
+ttf-iosevka-nerd
+noto-fonts
+noto-fonts-emoji
+# display manager (decided 2026-11-24): ly
+ly

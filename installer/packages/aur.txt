@@ -1,0 +1,7 @@
+# Arkry · AUR / foreign (confirmed with installer/resolver.txt).
+# The AUR helper (yay) is installed by 30-tools.sh.
+# NOTE: 'sqsh' removed -> its AUR package depends on 'freetds-patched-enum' (nonexistent).
+#       MSSQL is covered by freetds/tsql (tools-ad.txt) and impacket/netexec.
+bibata-cursor-theme
+openvpn-update-resolv-conf-git
+openvpn-update-systemd-resolved
