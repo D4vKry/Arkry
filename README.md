@@ -6,6 +6,10 @@ An Arch Linux-based pentesting setup, built as a reproducible installer instead 
 
 Made for CTFs, Hack The Box and other authorized, controlled environments. Use it only on systems you own or have explicit permission to test.
 
+## Full guide
+
+You can follow this full instalation --> https://d4vkry.github.io/guias/arkry/ 
+
 ## How it works
 
 Two phases:
