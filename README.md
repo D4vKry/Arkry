@@ -2,6 +2,8 @@
 
 An Arch Linux-based pentesting setup, built as a reproducible installer instead of a prebuilt ISO. You install Arch the way you like it, run one script, and end up with a ready bspwm desktop plus the usual offensive-security toolset.
 
+<img width="1920" height="1076" alt="image" src="https://github.com/user-attachments/assets/2e902119-eca3-40da-8db1-b5f2e1c0723d" />
+
 Made for CTFs, Hack The Box and other authorized, controlled environments. Use it only on systems you own or have explicit permission to test.
 
 ## How it works
